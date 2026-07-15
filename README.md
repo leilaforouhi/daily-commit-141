@@ -1,4 +1,4 @@
-def find_duplicate(items):
+def find_duplicates(items):
     duplicates = []
 
     for item in items:
